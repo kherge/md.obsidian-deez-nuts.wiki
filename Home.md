@@ -1,4 +1,4 @@
-This is an [Obsidian](https://obsidian.md) vault that was created based on an idea post on the [/r/ObsidianMD](https://www.reddit.com/r/ObsidianMD/comments/1j66utn/introducing_deeznuts_not_a_meme/) subreddit. While the post was a response to the deluge of "use this system for maximum Obsidian productivity" posts, it has some good ideas! This vault attempts to implement the idea, with some opinionated choices on plugins and configuration settings that could improve the experience of working with the vault.
+This is an [Obsidian](https://obsidian.md) vault that was created from an idea posted on the [/r/ObsidianMD](https://www.reddit.com/r/ObsidianMD/comments/1j66utn/introducing_deeznuts_not_a_meme/) subreddit. While the post was a response to the deluge of "use this system for maximum Obsidian productivity" posts, it has some good ideas! This vault attempts to implement the idea, with some opinionated choices on plugins and configuration settings that could improve the experience of working with the vault.
 
 # Setup
 
